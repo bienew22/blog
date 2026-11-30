@@ -1,5 +1,6 @@
-# TODO (2026-11-18 ~ 2026-11-22)
-- 이미지 업로드
+# TODO (2026-11-30 ~ 2026-12-06)
+- v2 배포 : main에 merge
+- markdown to html : 인용 컴포넌트 추가
 
 # TODO
 - [H] ci-cd : 배포용 docker-compose 구축 (연기 : 개인 휴식)
